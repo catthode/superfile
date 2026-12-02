@@ -1,5 +1,11 @@
 {
   "name": "Superfile",
-  "icon": "fa-solid fa-folder-tree",
-  "description": "Terminal file manager styling."
+  "description": "Warm OLED styling for the terminal file manager.",
+  "keywords": "superfile terminal file manager",
+  "icon": {
+    "glyph": "▤"
+  },
+  "install": {
+    "text": "cp catthode.toml ~/.config/superfile/theme/"
+  }
 }
